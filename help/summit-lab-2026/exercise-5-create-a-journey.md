@@ -1,13 +1,12 @@
 ---
 title: Exercice 5 - Créer un parcours
-description: Réutilisez la stratégie de sélection dans un parcours déclenché par un comportement pour la diffusion d’offres par SMS.
-feature: Journeys
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: '2026-05-12T00:00:00.000Z'
-jira: KT-
+description: Dans cet exercice, vous allez réutiliser la stratégie de sélection dans un parcours déclenché par un comportement pour la diffusion d'offres par SMS.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 543
+last-substantial-update: 2026-12-04
+jira: KT-23360
 index: false
 autotag-review: '2026-05-14T18:11:38.354Z'
 TQID: 'https://experienceleague.adobe.com/LiZsDte0ZA1di7WtzWtLp92qQknuWP9AV7X2FdXpGNE'
@@ -27,9 +26,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '40'
+source-wordcount: '44'
 ht-degree: 0%
 ---
 
@@ -37,4 +36,4 @@ ht-degree: 0%
 
 Dans cet exercice, vous allez réutiliser la stratégie de sélection dans un parcours déclenché par un comportement pour la diffusion d&#39;offres par SMS.
 
->[!VIDEO](https://video.tv.adobe.com/v/XXXXXXX/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)

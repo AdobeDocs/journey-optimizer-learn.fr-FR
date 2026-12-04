@@ -2,9 +2,9 @@
 title: Conférence 2 - Comprendre les méthodes de classement
 description: Découvrez les différentes méthodes de classement disponibles dans Adobe Journey Optimizer Decisioning, notamment les modèles d'optimisation de l'IA et les formules de classement basées sur des règles.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
+role: Developer, User
+level: Beginner
+doc-type: Feature Video
 duration: 153
 last-substantial-update: '2026-05-22T00:00:00.000Z'
 jira: KT-21384
@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
 source-wordcount: '52'
 ht-degree: 0%
@@ -46,4 +46,4 @@ ht-degree: 0%
 
 Découvrez les différentes méthodes de classement disponibles dans Adobe Journey Optimizer Decisioning, y compris les formules de classement basées sur des règles et les modèles d’optimisation de l’IA.
 
->[!VIDEO](https://video.tv.adobe.com/v/3491467/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3491465/?learn=on&enablevpops)
