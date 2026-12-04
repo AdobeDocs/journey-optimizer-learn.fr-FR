@@ -43,4 +43,4 @@ ht-degree: 0%
 
 Créez un modèle d’optimisation de l’IA personnalisé et une formule de classement basée sur des règles, puis assemblez votre collection d’offres, vos règles d’éligibilité et votre méthode de classement dans une stratégie de sélection réutilisable.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508719/?captions=fre_fr&learn=on&enablevpops)
