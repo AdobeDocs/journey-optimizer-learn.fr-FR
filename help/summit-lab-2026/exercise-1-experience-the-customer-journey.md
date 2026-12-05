@@ -1,11 +1,11 @@
 ---
 title: Expérience du parcours client
-description: Explorez l'expérience client de bout en bout sur le site de démonstration de SecurFinancial (du visiteur anonyme à l'utilisateur enregistré avec une offre de produit personnalisée, en passant par une demande de prêt qui déclenche un SMS en temps réel), le tout orchestré par Adobe Journey Optimizer.
+description: Explorez le parcours client de SecurFinancial, allant du visiteur anonyme aux offres de produits personnalisées, en passant par un SMS généré par une demande de prêt.
 feature: Journeys, Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Technical Video
-duration: 198
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
+duration: 199
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21187
 recommendations: noCatalog, noDisplay
@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '92'
+source-wordcount: '73'
 ht-degree: 0%
 ---
 

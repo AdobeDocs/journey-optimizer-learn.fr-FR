@@ -1,8 +1,9 @@
 ---
 user-guide-title: Prise de décision optimisée par l’IA pour les expériences web dans Adobe Journey Optimizer
 user-guide-description: Dans cet atelier, vous apprendrez à construire un système de prise de décision à l’aide de Adobe Journey Optimizer. Vous configurez une logique qui identifie l’offre de produit la plus appropriée par client, en tenant compte du profil financier et des actions en temps réel, puis vous effectuez un déploiement cohérent via une bannière web et des SMS.
-role: User
-level: Beginner,Intermediate
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
 breadcrumb-title: prise de décision basée sur l’ia pour des expériences web
 breadcrumb-url: /docs/journey-optimizer-learn/summit-labs/ai-powered-decisioning-for-web-experiences/introduction
 auto-video-transcripts: true
@@ -21,16 +22,15 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 690bace76fc718e0892ed4bf54a15b0ff6b4d2ac
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '116'
+source-wordcount: '111'
 ht-degree: 0%
 ---
 
 # Prise de décision optimisée par l’IA pour les expériences web {#ai-powered-decisioning-for-web-experiences}
 
 + [Introduction](/help/summit-lab-2026/introduction.md)
-+ [Configuration de l’environnement de laboratoire](/help/summit-lab-2026/set-up-the-lab-environment.md)
 + [Exercice 1 : découvrir le parcours client](/help/summit-lab-2026/exercise-1-experience-the-customer-journey.md)
 + [Conférence 1 - Fonctionnement d’Experience Decisioning](/help/summit-lab-2026/lecture-1-how-experience-decisioning-works.md)
 + [Exercice 2 - Sous le capot - Règles relatives aux offres, aux collections et aux décisions](/help/summit-lab-2026/exercise-2-under-the-hood.md)

@@ -1,11 +1,11 @@
 ---
 title: Conférence 1 - Fonctionnement d’Experience Decisioning
-description: Découvrez comment Adobe Journey Optimizer Decisioning sélectionne et diffuse l’offre la plus pertinente pour chaque client, depuis les pools d’offres et les collections, en passant par le filtrage d’éligibilité et le classement, jusqu’aux stratégies de sélection et aux politiques de décision.
+description: Découvrez comment Adobe Journey Optimizer Decisioning utilise des collections d'offres, des règles d'éligibilité, un classement et des stratégies de sélection pour diffuser des offres pertinentes.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Technical Video
-duration: 499
+duration: 500
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21188
 index: false
@@ -32,9 +32,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '76'
+source-wordcount: '63'
 ht-degree: 0%
 ---
 

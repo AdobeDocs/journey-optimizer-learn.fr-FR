@@ -1,11 +1,11 @@
 ---
-title: Prise de décision optimisée par l’IA pour les expériences web dans Adobe Journey Optimizer - Introduction
-description: Découvrez comment créer un système de prise de décision à l’aide de Adobe Journey Optimizer. Configurez une logique qui identifie l’offre de produit la plus appropriée par client, en tenant compte du profil financier et des actions en temps réel, puis déployez-la de manière cohérente via une bannière web et des SMS.
+title: Prise de décision web de Adobe Journey Optimizer - Introduction
+description: Découvrez comment créer un workflow de prise de décision dans Adobe Journey Optimizer pour sélectionner des offres de produit personnalisées et les diffuser par le biais de bannières web et de SMS.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -34,9 +34,9 @@ level_v2:
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '161'
 ht-degree: 0%
 ---
 
@@ -48,4 +48,8 @@ Au cours de cinq exercices, vous apprendrez à construire un système de prise d
 
 >[!VIDEO](https://video.tv.adobe.com/v/3489060/?captions=fre_fr&learn=on&enablevpops)
 
-Affichez le classeur [ici](https://adobelabs.dev/developers/l610/).
+Affichez le classeur du Summit Lab [ici](https://adobelabs.dev/events/summit26/developers/l610/).
+
+>[!NOTE]
+>
+>L’environnement de laboratoire utilisé dans ce tutoriel n’était disponible que pendant la session Live Summit. Utilisez le classeur du Summit Lab comme référence pour comprendre le workflow. Il se peut que vous ne puissiez pas reproduire toutes les étapes dans votre propre environnement.
