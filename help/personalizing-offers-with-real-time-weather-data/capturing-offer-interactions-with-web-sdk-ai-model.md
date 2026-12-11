@@ -73,7 +73,7 @@ Cette configuration rationalisée garantit que tous les événements météorolo
 
 ## Capturer Des Événements D’Affichage D’Offre (Impressions)
 
-La structure HTML de l’offre a été modifiée pour inclure des éléments interactifs (en particulier des balises `<a>` et `<button>`) permettant aux utilisateurs et utilisatrices d’interagir avec l’offre (par exemple, les boutons « Demander l’offre » ou « En savoir plus »).
+La structure HTML de l’offre a été modifiée pour inclure des éléments interactifs - en particulier des balises `<a>` et `<button>` - permettant aux utilisateurs d’interagir avec l’offre (par exemple, les boutons « Demander l’offre » ou « En savoir plus »).
 
 Chaque bouton comprend un attribut data-offer-id afin que l’interaction correspondante puisse être correctement suivie.
 
@@ -167,11 +167,11 @@ Ce modèle d’IA est référencé dans une formule de classement ou une straté
 - Connexion à Journey Optimizer
 - Accédez à Prise de décision -> Configuration de la stratégie -> Modèles d’IA ->Créer un modèle d’IA.
 - Veillez à utiliser le jeu de données correct
-  ![ai-model](assets/ai-model.png)
+  ![modèle-ai](assets/ai-model.png)
 - Enregistrez et activez le modèle d’IA.
 - Mettez à jour la stratégie de sélection créée à l’étape précédente pour utiliser le modèle d’IA pour la méthode de classement .
-  ![update-selection-strategy](assets/update-selection-strategy.png)
+  ![stratégie-sélection-mise-à-jour](assets/update-selection-strategy.png)
 
 ## Tester la solution
 
-Incluez le [fichier JavaScript mis à jour](assets/ai-model.js) dans la [page web existante](assets/weather-offers.html)
+Inclure le fichier JavaScript [mis à jour](assets/ai-model.js) dans la [page web existante](assets/weather-offers.html)
