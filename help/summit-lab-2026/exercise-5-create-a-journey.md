@@ -36,4 +36,4 @@ ht-degree: 0%
 
 Dans cet exercice, vous allez réutiliser la stratégie de sélection dans un parcours déclenché par un comportement pour la diffusion d&#39;offres par SMS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509236/?captions=fre_fr&learn=on&enablevpops)
