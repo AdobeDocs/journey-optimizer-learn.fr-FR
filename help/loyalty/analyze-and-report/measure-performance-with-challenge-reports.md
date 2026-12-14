@@ -1,6 +1,6 @@
 ---
-title: Mesurer les performances des défis à l’aide de rapports de défis
-description: Utilisez des rapports de défis et des tableaux de bord pour mesurer la participation, les taux d’achèvement et le chiffre d’affaires de votre programme de fidélité.
+title: Mesurer les performances des défis à l’aide des rapports sur les défis
+description: Utilisez les rapports et tableaux de bord des défis pour mesurer la participation, les taux d’achèvement et les revenus de votre programme de fidélité.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 6494b51da77e23e184d33e235fd612700b2a801d
-workflow-type: tm+mt
-source-wordcount: 44
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '44'
+ht-degree: 100%
 ---
 
+# Mesurer les performances des défis à l’aide des rapports sur les défis
 
-# Mesurer les performances des défis à l’aide de rapports de défis
-
-Utilisez des rapports de défis et des tableaux de bord pour mesurer la participation, les taux d’achèvement et le chiffre d’affaires de votre programme de fidélité.
+Utilisez les rapports et tableaux de bord des défis pour mesurer la participation, les taux d’achèvement et les revenus de votre programme de fidélité.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497561/?captions=fre_fr&learn=on&enablevpops)

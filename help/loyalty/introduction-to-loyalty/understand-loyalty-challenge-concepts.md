@@ -1,6 +1,6 @@
 ---
-title: Comprendre les concepts du défi de fidélité
-description: comprendre les concepts de base et le vocabulaire derrière Journey Optimizer Loyalty ; Vous apprendrez ce qui constitue un défi de fidélité (défis, tâches et récompenses) et comment les pièces s’assemblent, afin d’avoir le modèle mental dont vous avez besoin avant d’en créer un dans le module suivant.
+title: Comprendre les concepts des défis de fidélité
+description: 'Découvrez les concepts fondamentaux et le vocabulaire d’Adobe Journey Optimizer Loyalty. Vous découvrirez ce qui compose un défi de fidélité : les défis, tâches et récompenses et comment ces éléments s’articulent, afin d’assimiler son fonctionnement avant d’en créer un dans le module suivant.'
 role: Admin, User
 level: Beginner
 doc-type: Slideshow
@@ -20,14 +20,14 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '90'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Comprendre les concepts du défi de fidélité
+# Comprendre les concepts des défis de fidélité
 
-comprendre les concepts de base et le vocabulaire derrière Journey Optimizer Loyalty ; Vous apprenez ce qui constitue un défi de fidélité et comment les pièces s’assemblent, afin d’avoir le modèle mental dont vous avez besoin avant d’en créer un dans le module suivant.
+Découvrez les concepts fondamentaux et le vocabulaire d’Adobe Journey Optimizer Loyalty. Vous allez découvrir ce qui constitue un défi de fidélité et comment ses composants fonctionnent, afin de maîtriser ses principes de base avant d’en créer un dans le module suivant.
 
 >[!SLIDE](understand-loyalty-challenge-concepts)
 

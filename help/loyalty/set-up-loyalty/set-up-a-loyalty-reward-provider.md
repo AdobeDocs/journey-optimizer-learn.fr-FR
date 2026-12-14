@@ -1,6 +1,6 @@
 ---
 title: Configurer un fournisseur de récompenses de fidélité
-description: Découvrez comment configurer un fournisseur de récompense.
+description: Découvrez comment configurer un fournisseur de récompenses.
 level: Beginner
 doc-type: Feature Video
 duration: 198
@@ -26,15 +26,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 48
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '48'
+ht-degree: 100%
 ---
-
 
 # Configurer un fournisseur de récompenses de fidélité
 
-Découvrez comment configurer un fournisseur de récompenses, créer des définitions de récompense et configurer des payloads de récompense afin que Adobe Journey Optimizer puisse émettre des récompenses de fidélité par le biais de votre système de récompenses externe.
+Découvrez comment configurer un fournisseur de récompenses, créer des définitions de récompenses et configurer des payloads de récompense afin qu’Adobe Journey Optimizer puisse émettre des récompenses de fidélité par le biais de votre système de récompenses externe.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497411/?captions=fre_fr&learn=on&enablevpops)

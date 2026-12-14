@@ -1,6 +1,6 @@
 ---
 title: Publier un défi et générer un parcours
-description: Découvrez comment publier un défi et générer automatiquement un parcours. Découvrez comment les communications de défi sont traduites en orchestration de parcours, examinez la structure de parcours générée et personnalisez-la avec des conditions supplémentaires, une logique de prise de décision ou d’optimisation.
+description: Découvrez comment publier un défi et générer automatiquement un parcours. Découvrez comment les communications des défis sont transformées en orchestration de parcours, vérifiez la structure de parcours générée et personnalisez-la avec des conditions supplémentaires, de la prise de décision ou une logique d’optimisation.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -28,15 +28,13 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 84
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '84'
+ht-degree: 100%
 ---
-
 
 # Publier un défi et générer un parcours
 
-Découvrez comment publier un défi et générer automatiquement un parcours. Découvrez comment les communications de défi sont traduites en orchestration de parcours, examinez la structure de parcours générée et personnalisez-la avec des conditions supplémentaires, une logique de prise de décision ou d’optimisation.
+Découvrez comment publier un défi et générer automatiquement un parcours. Découvrez comment les communications des défis sont transformées en orchestration de parcours, vérifiez la structure de parcours générée et personnalisez-la avec des conditions supplémentaires, de la prise de décision ou une logique d’optimisation.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3498579/?captions=fre_fr&learn=on&enablevpops)

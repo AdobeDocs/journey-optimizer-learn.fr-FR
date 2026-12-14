@@ -1,6 +1,6 @@
 ---
 title: Créer une carte de contenu de défi
-description: Découvrez comment créer une carte de contenu de défi à l’aide de modèles, d’images, de boutons et de configurations d’application prédéfinis afin de promouvoir les défis de fidélité et d’afficher la progression des participants dans votre application.
+description: Découvrez comment créer une carte de contenu de défi à l’aide de modèles préconfigurés, d’images, de boutons et de configurations d’application afin de promouvoir les défis de fidélité et d’afficher la progression des participantes et participants dans votre application.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -27,15 +27,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 64
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '64'
+ht-degree: 100%
 ---
-
 
 # Créer une carte de contenu de défi
 
-Découvrez comment créer une carte de contenu de défi à l’aide de modèles, d’images, de boutons et de configurations d’application prédéfinis afin de promouvoir les défis de fidélité et d’afficher la progression des participants dans votre application.
+Découvrez comment créer une carte de contenu de défi à l’aide de modèles préconfigurés, d’images, de boutons et de configurations d’application afin de promouvoir les défis de fidélité et d’afficher la progression des participantes et participants dans votre application.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496531/?captions=fre_fr&learn=on&enablevpops)

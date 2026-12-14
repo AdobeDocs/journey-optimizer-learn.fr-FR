@@ -1,6 +1,6 @@
 ---
-title: Créez un défi de fidélité et obtenez des informations avec CX Enterprise Coworker
-description: Découvrez comment utiliser CX Enterprise Coworker pour créer et lancer des défis de fidélité dans Adobe Journey Optimizer.
+title: Créer un défi de fidélité et en obtenir des informations pertinentes avec CX Enterprise Coworker
+description: Découvrez comment utiliser CX Enterprise Coworker pour créer et mettre en place des défis de fidélité dans Adobe Journey Optimizer.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -30,13 +30,13 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 6b3d2ad0ea5d8f185d6c8482e2f4f92f4bb75ded
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Créez un défi de fidélité et obtenez des informations avec CX Enterprise Coworker
+# Créer un défi de fidélité et en obtenir des informations pertinentes avec CX Enterprise Coworker
 
-Utilisez des invites en langage clair pour créer, configurer et lancer les défis de fidélité avec CX Enterprise Coworker. Dans cette vidéo, découvrez comment définir des audiences, des récompenses et des plannings, automatiser la configuration des parcours et passer en revue les informations sur les défis.
+Utilisez des prompts en langage clair pour créer, configurer et mettre en place des défis de fidélité avec CX Enterprise Coworker. Dans cette vidéo, découvrez comment définir des audiences, des récompenses et des plannings, automatiser la configuration des parcours et passer en revue les informations sur les défis.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496540/?captions=fre_fr&learn=on&enablevpops)

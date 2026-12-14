@@ -1,6 +1,6 @@
 ---
 title: Tester la solution
-description: Créez une page web simple pour capturer des événements d’impression et de clic sur les offres.
+description: Créez une page web simple pour capturer les événements d’impression et de clic des offres.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,17 +25,17 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '241'
-ht-degree: 2%
+ht-degree: 100%
 ---
 # Tester la solution
 
-## Déploiement des exemples de ressources
+## Déployer les exemples de ressources
 
-Si Node.js n’est pas installé, téléchargez-le et [installez-le ici](https://nodejs.org/)
+Si Node.js n’est pas installé, téléchargez-le et [installez-le ici](https://nodejs.org/).
 
-Vérifiez l’installation en exécutant :
+Vérifiez l’installation en exécutant :
 
 `node -v`
 
@@ -43,7 +43,7 @@ Vérifiez l’installation en exécutant :
 
 ## Configurer le dossier du projet
 
-Créez un répertoire pour l’exemple d’application à l’aide des commandes suivantes :
+Créez un nouveau répertoire pour l’exemple d’application à l’aide des commandes suivantes :
 
 `mkdir frequency-capping `
 
@@ -53,41 +53,41 @@ Créez un répertoire pour l’exemple d’application à l’aide des commandes
 
 `npm init -y`
 
-## Installation des frameworks requis
+## Installer les frameworks requis
 
 `npm install express`
 
 ## Copier les fichiers de ressources
 
 * Décompressez et placez le contenu de [server.zip](assets/server.zip) dans le dossier `frequency-capping`.
-* Extrayez le contenu de [public.zip](assets/public.zip)dans le dossier &#39;frequency-capping&#39;
+* Extrayez le contenu de [public.zip](assets/public.zip) dans le dossier « frequency-capping ».
 
-## Mettre à jour l’URL de la surface dans le fichier JavaScript
+## Mettre à jour l’URL de surface dans le fichier JavaScript
 
-Ouvrez le `frequency-capping.js` situé dans le `public\scripts` et mettez à jour la propriété surfaces pour qu’elle corresponde à la configuration de canal utilisée dans la campagne
+Ouvrez `frequency-capping.js` situé dans `public\scripts` et mettez à jour la propriété de surfaces pour qu’elle corresponde à la configuration des canaux utilisée dans la campagne.
 
-## Démarrer le nœud js server
+## Démarrer le serveur Node.js
 
-Accédez au dossier `c:\frequency-capping` . Exécutez la commande `node server.js` pour démarrer le serveur JS de nœud sur le port 3000.
+Accédez au dossier `c:\frequency-capping`. Exécutez la commande `node server.js` pour démarrer le serveur Node.js sur le port 3000.
 
 
-## Mise à jour de la propriété Adobe Experience Platform Tags
+## Mettre à jour la propriété de balises Adobe Experience Platform
 
-Ouvrez le fichier `frequency-capping.html` situé dans le dossier `public` dans l’éditeur de texte et remplacez la balise de script par la balise de script de votre propriété de balise Adobe Experience Platform créée à l’étape précédente de ce tutoriel. Veillez à enregistrer le fichier
+Ouvrez le fichier `frequency-capping.html` situé dans le dossier `public` dans un éditeur de texte et remplacez la balise script par la balise script de votre propriété de balises Adobe Experience Platform créée lors de l’étape précédente de ce tutoriel. Assurez-vous d’enregistrer le fichier.
 
 ```
 <script src="https://assets.adobedtm.com/AEM_TAGS/launch-ENabcd1234.min.js" async></script>
 ```
 
-## Interaction avec les offres
+## Interagir avec les offres
 
 * Ouvrez la [page web](http://localhost:3000) dans votre navigateur préféré.
-* Interaction avec l’offre
+* Interagir avec l’offre
 * Actualiser la page
-* Selon les règles de limitation de la fréquence, une nouvelle offre doit s’afficher
+* En fonction des règles de capping de la fréquence, vous devriez voir une nouvelle offre.
 
 ## Afficher le rapport
 
-* Connexion à Journey Optimizer
-* Accédez à Gestion des Parcours ->Campagnes
-* Cliquez sur la campagne, puis sélectionnez le rapport approprié dans le menu Rapport .
+* Connectez-vous à Journey Optimizer.
+* Accédez à Gestion des parcours -> Campagnes.
+* Cliquez sur la campagne, puis sélectionnez le rapport approprié dans le menu des rapports.

@@ -1,6 +1,6 @@
 ---
-title: Configurer la messagerie de cycle de vie pour votre défi
-description: Découvrez comment configurer la messagerie multicanal pour chaque étape d’un défi de fidélité.
+title: Configurer les messages du cycle de vie de votre défi
+description: Découvrez comment configurer des messages multicanaux pour chaque étape d’un défi de fidélité.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 52
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '52'
+ht-degree: 100%
 ---
 
+# Configurer les messages du cycle de vie de votre défi
 
-# Configurer la messagerie de cycle de vie pour votre défi
-
-Découvrez comment configurer la messagerie multicanal pour chaque étape d’un défi de fidélité, des invitations et des messages d’engagement aux notifications d’achèvement et de récompense.
+Découvrez comment configurer des messages multicanaux pour chaque étape d’un défi de fidélité, des invitations et des messages d’engagement aux notifications de réussite et de récompense.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497457/?captions=fre_fr&learn=on&enablevpops)

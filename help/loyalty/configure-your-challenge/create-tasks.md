@@ -1,6 +1,6 @@
 ---
 title: Créer des tâches pour votre défi de fidélité
-description: Découvrez comment créer et configurer des tâches de défi de fidélité à l’aide d’activités d’achat, de dépense et d’événement personnalisé, y compris les règles d’éligibilité, les exclusions et les modèles de tâche réutilisables.
+description: Découvrez comment créer et configurer des tâches de défi de fidélité à l’aide d’activités d’achats, de dépenses et d’événements personnalisés, en incluant des règles d’éligibilité, des exclusions et des modèles de tâches réutilisables.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 60
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '60'
+ht-degree: 100%
 ---
-
 
 # Créer des tâches pour votre défi de fidélité
 
-Découvrez comment créer et configurer des tâches de défi de fidélité à l’aide d’activités d’achat, de dépense et d’événement personnalisé, y compris les règles d’éligibilité, les exclusions et les modèles de tâche réutilisables.
+Découvrez comment créer et configurer des tâches de défi de fidélité à l’aide d’activités d’achats, de dépenses et d’événements personnalisés, en incluant des règles d’éligibilité, des exclusions et des modèles de tâches réutilisables.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496444/?captions=fre_fr&learn=on&enablevpops)

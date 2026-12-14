@@ -1,6 +1,6 @@
 ---
-title: Implémenter le capping de la fréquence sur les offres Adobe Journey Optimizer (AJO) diffusées via AJO Decisioning
-description: Ce tutoriel étend une implémentation Adobe Journey Optimizer (AJO) existante en activant le capping de la fréquence sur les offres diffusées à l’aide d’AJO Decisioning. Elle décrit comment capturer les événements d’impression et d’interaction utilisés dans le capping de la fréquence.
+title: Mettre en œuvre un capping de fréquence sur les offres Adobe Journey Optimizer (AJO) diffusées via la prise de décision d’AJO
+description: Ce tutoriel étend une mise en œuvre existante d’Adobe Journey Optimizer (AJO) en activant un capping de fréquence sur les offres diffusées à l’aide de la prise de décision d’AJO. Il décrit comment capturer les événements d’impression et d’interaction utilisés dans le capping de la fréquence.
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,23 +24,23 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '214'
-ht-degree: 7%
+ht-degree: 100%
 ---
-# Implémenter le capping de la fréquence sur les offres Adobe Journey Optimizer (AJO) diffusées via AJO Decisioning
+# Mettre en œuvre un capping de fréquence sur les offres Adobe Journey Optimizer (AJO) diffusées via la prise de décision d’AJO
 
-Ce tutoriel explique comment appliquer un capping de la fréquence aux offres dans Adobe Journey Optimizer afin de contrôler la fréquence à laquelle les utilisateurs voient la même offre au fil du temps.
+Ce tutoriel montre comment appliquer un capping de la fréquence aux offres dans Adobe Journey Optimizer afin de contrôler la fréquence à laquelle les utilisateurs et les utilisatrices voient la même offre au fil du temps.
 
-Ce tutoriel suppose que vous avez déjà configuré une campagne AJO en suivant le tutoriel [personnalisation des offres en fonction des conditions météorologiques](https://experienceleague.adobe.com/fr/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)
+Ce tutoriel suppose que vous avez déjà configuré une campagne AJO en suivant le [tutoriel sur la personnalisation des offres en fonction des conditions météorologiques](https://experienceleague.adobe.com/fr/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction).
 
-En capturant les événements decisioning.propositionDisplay et decisioning.propositionInteract par le biais d’Adobe Web SDK et en les mappant à des schémas XDM dans Adobe Experience Platform (AEP), Adobe Journey Optimizer peut effectuer le suivi précis des impressions et des interactions d’offre, ce qui permet le capping de la fréquence afin de limiter la fréquence d’affichage d’une offre à un utilisateur.
+En capturant les événements decisioning.propositionDisplay et decisioning.propositionInteract par le biais du SDK web Adobe et en effectuant leur mappage vers des schémas XDM dans Adobe Experience Platform (AEP), Adobe Journey Optimizer peut effectuer un suivi précis des impressions et des interactions des offres, ce qui permet au capping de la fréquence de limiter le nombre de fois où une offre est présentée à un utilisateur ou une utilisatrice.
 
-## Conditions préalables pour ce tutoriel
+## Prérequis pour ce tutoriel
 
-Avant de poursuivre, assurez-vous de disposer d’une campagne Adobe Journey Optimizer valide à l’aide de Decisioning qui diffuse activement des offres vers une surface web.
+Avant de poursuivre, assurez-vous de disposer d’une campagne Adobe Journey Optimizer valide qui utilise la prise de décision et qui diffuse activement des offres vers une destination web.
 
-Ce tutoriel suppose que la diffusion d’offres fonctionne déjà et se concentre exclusivement sur la configuration et la validation du comportement de limitation de la fréquence.
+Ce tutoriel suppose que la diffusion des offres fonctionne déjà et se concentre exclusivement sur la configuration et la validation du comportement du capping de la fréquence.
 
 
 

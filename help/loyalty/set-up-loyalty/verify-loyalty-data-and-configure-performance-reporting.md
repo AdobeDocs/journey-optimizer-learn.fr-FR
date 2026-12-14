@@ -1,6 +1,6 @@
 ---
 title: Vérifier les données de fidélité et configurer les rapports de performances
-description: Découvrez comment tester l’ingestion des données de profil de fidélité et d’événement, vérifier les jeux de données et les profils clients unifiés, et configurer les paramètres de performances de fidélité.
+description: Découvrez comment tester l’ingestion des profils de fidélité et des données d’évènements, vérifier les jeux de données et les profils clients unifiés et configurer les paramètres de performances de Loyalty.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: c6d18e0a5cc1f80affb52852be6d7fcc6c832fe1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Vérifier les données de fidélité et configurer les rapports de performances
 
-Découvrez comment envoyer des exemples de données de profil de fidélité et d’événement à Adobe Experience Platform, vérifier qu’elles apparaissent dans les jeux de données et le profil client unifié, puis sélectionner les jeux de données et donner la priorité à un KPI dans les paramètres Performances de fidélité .
+Découvrez comment envoyer des exemples de données de profils de fidélité et de données d’évènements à Adobe Experience Platform et vérifier qu’elles apparaissent dans les jeux de données et le profil client unifié. Apprenez comment sélectionner ensuite les jeux de données et donner la priorité à un KPI dans les paramètres de performances de la fidélité.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504122/?captions=fre_fr&learn=on)

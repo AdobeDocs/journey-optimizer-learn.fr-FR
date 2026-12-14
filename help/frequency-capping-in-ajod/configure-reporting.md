@@ -1,6 +1,6 @@
 ---
-title: Configurer des sources de données de rapports
-description: Cette étape implique la configuration des sources de données nécessaires dans Adobe Experience Platform pour activer le reporting sur les impressions d'offre et les interactions de clics. Le jeu de données utilisé pour capturer ces événements doit être basé sur un schéma qui inclut le groupe de champs Détails web pour prendre en charge les fonctionnalités de création de rapports.
+title: Configurer les sources de données des rapports
+description: Cette étape consiste à configurer les sources de données nécessaires dans Adobe Experience Platform pour permettre la création de rapports sur les impressions et les interactions par clic des offres. Le jeu de données utilisé pour capturer ces événements doit être basé sur un schéma qui inclut le groupe de champs Détails web pour prendre en charge les fonctionnalités de création de rapports.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '94'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# Configurer des sources de données de rapports
+# Configurer les sources de données des rapports
 
-Pour commencer la configuration des rapports pour Adobe Journey Optimizer Offer Decisioning
+Pour commencer la configuration des rapports pour Offer Decisioning d’Adobe Journey Optimizer
 
-- Se connecter à _&#x200B;**&#x200B;**&#x200B;_
+- Connectez-vous à _**Journey Optimizer**_.
 
-- Accédez à _&#x200B;**Administration ->Configurations ->Rapports ->Gérer ->Ajouter un jeu de données**&#x200B;_
-- Sélectionnez le _&#x200B;**jeu de données-schéma-météo**&#x200B;_, qui stocke l’impression de l’offre et les événements de clic générés dans le tutoriel précédent.
+- Accédez à _**Administration -> Configurations -> Rapports -> Gérer -> Ajouter un jeu de données**_.
+- Sélectionnez _**Weather-schema-dataset**_, qui stocke les événements d’impression et de clics des offres générés lors du tutoriel précédent.
