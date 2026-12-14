@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment configurer les récompenses de défis en sélectionnant les types de récompense, en définissant les méthodes de remise et en récompensant les participants et participantes lorsqu’ils atteignent des paliers clés ou réussissent le défi.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496483/?captions=fre_fr&learn=on&enablevpops)

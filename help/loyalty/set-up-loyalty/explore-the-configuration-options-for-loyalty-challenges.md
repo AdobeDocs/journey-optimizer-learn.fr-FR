@@ -32,4 +32,4 @@ ht-degree: 100%
 
 Découvrez les options de configuration qui prennent en charge les défis de fidélité, notamment les paramètres globaux, les rapports, les récompenses, le mappage d’événements, l’inventaire des produits et les exclusions. Pour obtenir des conseils détaillés sur la configuration, regardez les vidéos dédiées aux fournisseurs de récompense et au mappage d’événements.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504405/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504416/?captions=fre_fr&learn=on&enablevpops)

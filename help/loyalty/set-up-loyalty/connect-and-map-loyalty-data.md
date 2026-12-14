@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment créer une connexion API HTTP et des flux de données, puis mapper les champs de profils de fidélité et d’événements entrants à vos jeux de données.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504118/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504131/?captions=fre_fr&learn=on)

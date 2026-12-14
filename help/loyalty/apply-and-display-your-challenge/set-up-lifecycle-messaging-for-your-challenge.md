@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment configurer des messages multicanaux pour chaque étape d’un défi de fidélité, des invitations et des messages d’engagement aux notifications de réussite et de récompense.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497457/?captions=fre_fr&learn=on&enablevpops)

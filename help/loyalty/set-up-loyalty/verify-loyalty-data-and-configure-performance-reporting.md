@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment envoyer des exemples de données de profils de fidélité et de données d’évènements à Adobe Experience Platform et vérifier qu’elles apparaissent dans les jeux de données et le profil client unifié. Apprenez comment sélectionner ensuite les jeux de données et donner la priorité à un KPI dans les paramètres de performances de la fidélité.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504119/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504122/?captions=fre_fr&learn=on)

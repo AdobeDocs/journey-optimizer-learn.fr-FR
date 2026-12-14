@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment utiliser des expériences basées sur du code pour promouvoir les défis de fidélité, afficher la progression des défis et diffuser du contenu personnalisé dans votre application en utilisant du HTML ou du JSON.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497467/?captions=fre_fr&learn=on&enablevpops)

@@ -33,4 +33,4 @@ ht-degree: 100%
 
 Découvrez comment naviguer dans Adobe Journey Optimizer, comprendre les quatre principaux rôles utilisateur et trouver les outils et paramètres pertinents pour votre rôle. Découvrez comment les organisations, les sandboxes et les autorisations façonnent votre espace de travail avant de créer votre premier cas d’usage.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508506?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508509?captions=fre_fr&learn=on){transcript=true}

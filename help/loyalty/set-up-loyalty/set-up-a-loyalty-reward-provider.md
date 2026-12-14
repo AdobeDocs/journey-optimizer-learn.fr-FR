@@ -35,4 +35,4 @@ ht-degree: 100%
 
 Découvrez comment configurer un fournisseur de récompenses, créer des définitions de récompenses et configurer des payloads de récompense afin qu’Adobe Journey Optimizer puisse émettre des récompenses de fidélité par le biais de votre système de récompenses externe.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497346/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497411/?captions=fre_fr&learn=on&enablevpops)

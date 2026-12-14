@@ -39,4 +39,4 @@ ht-degree: 100%
 
 Utilisez des prompts en langage clair pour créer, configurer et mettre en place des défis de fidélité avec CX Enterprise Coworker. Dans cette vidéo, découvrez comment définir des audiences, des récompenses et des plannings, automatiser la configuration des parcours et passer en revue les informations sur les défis.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496540/?captions=fre_fr&learn=on&enablevpops)

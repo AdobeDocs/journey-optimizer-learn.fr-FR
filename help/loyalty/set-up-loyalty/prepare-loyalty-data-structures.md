@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment configurer les schémas XDM et les jeux de données activés pour les profils nécessaires pour recevoir les données des membres et les données des évènements de fidélité dans Adobe Experience Platform.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504140/?captions=fre_fr&learn=on)

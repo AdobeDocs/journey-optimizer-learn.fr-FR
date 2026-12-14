@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment configurer un défi de fidélité en sélectionnant le type de défi approprié, en configurant les audiences et les plannings, en définissant les règles de participation et en contrôlant la façon dont la progression est suivie et récompensée.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496473/?captions=fre_fr&learn=on&enablevpops)

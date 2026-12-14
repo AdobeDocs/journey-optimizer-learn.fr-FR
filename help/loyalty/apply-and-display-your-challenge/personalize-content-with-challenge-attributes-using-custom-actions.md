@@ -41,4 +41,4 @@ ht-degree: 100%
 
 Découvrez comment récupérer les données des défis avec une action personnalisée et comment les utiliser pour personnaliser de manière dynamique les cartes de contenu et les expériences basées sur du code en fonction de la progression dans les défis et des récompenses de chaque membre.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503386/?captions=fre_fr&learn=on&enablevpops)

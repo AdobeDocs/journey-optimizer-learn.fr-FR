@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Découvrez comment créer et configurer des tâches de défi de fidélité à l’aide d’activités d’achats, de dépenses et d’événements personnalisés, en incluant des règles d’éligibilité, des exclusions et des modèles de tâches réutilisables.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496442/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496444/?captions=fre_fr&learn=on&enablevpops)

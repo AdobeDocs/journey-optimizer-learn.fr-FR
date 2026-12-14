@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Utilisez les rapports et tableaux de bord des défis pour mesurer la participation, les taux d’achèvement et les revenus de votre programme de fidélité.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497561/?captions=fre_fr&learn=on&enablevpops)

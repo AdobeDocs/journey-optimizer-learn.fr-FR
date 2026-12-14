@@ -26,4 +26,4 @@ ht-degree: 100%
 
 Découvrez le tableau de bord des insights sur la fidélité, où les insights générés par l’IA mettent en évidence les changements significatifs et hiérarchisent les résultats selon les KPI.
 
->[!VIDEO](https://video.tv.adobe.com/v/3502413/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3502424/?captions=fre_fr&learn=on&enablevpops)
