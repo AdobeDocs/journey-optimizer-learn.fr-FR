@@ -1,6 +1,6 @@
 ---
-title: Explorer les options de configuration pour les défis de fidélité
-description: Explorez les options de configuration qui prennent en charge les défis de fidélité, notamment les paramètres globaux, les rapports, les récompenses, le mappage d’événements, l’inventaire de produits et les exclusions. Pour obtenir des conseils de configuration détaillés, regardez les vidéos dédiées sur les fournisseurs de récompense et le mappage des événements.
+title: Explorer les options de configuration des défis de fidélité
+description: Découvrez les options de configuration qui prennent en charge les défis de fidélité, notamment les paramètres globaux, les rapports, les récompenses, le mappage d’événements, l’inventaire des produits et les exclusions. Pour obtenir des conseils détaillés sur la configuration, regardez les vidéos dédiées aux fournisseurs de récompense et au mappage d’événements.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -23,13 +23,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 07cd7b44db7e534b5b7b3cf7b96fe7ce584047c3
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '80'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Explorer les options de configuration pour les défis de fidélité
+# Explorer les options de configuration des défis de fidélité
 
-Explorez les options de configuration qui prennent en charge les défis de fidélité, notamment les paramètres globaux, les rapports, les récompenses, le mappage d’événements, l’inventaire de produits et les exclusions. Pour obtenir des conseils de configuration détaillés, regardez les vidéos dédiées sur les fournisseurs de récompense et le mappage des événements.
+Découvrez les options de configuration qui prennent en charge les défis de fidélité, notamment les paramètres globaux, les rapports, les récompenses, le mappage d’événements, l’inventaire des produits et les exclusions. Pour obtenir des conseils détaillés sur la configuration, regardez les vidéos dédiées aux fournisseurs de récompense et au mappage d’événements.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504416/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504405/?learn=on&enablevpops)

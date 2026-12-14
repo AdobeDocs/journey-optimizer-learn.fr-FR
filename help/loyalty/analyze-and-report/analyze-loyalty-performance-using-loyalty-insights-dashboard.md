@@ -1,6 +1,6 @@
 ---
-title: Analysez les performances de fidélité avec le tableau de bord des insights
-description: Explorez le tableau de bord des informations de fidélité, où les informations générées par l’IA font apparaître des modifications importantes et classent les résultats par ordre de priorité selon les KPI.
+title: Analysez les performances de fidélité avec le tableau de bord d’informations
+description: Découvrez le tableau de bord des insights sur la fidélité, où les insights générés par l’IA mettent en évidence les changements significatifs et hiérarchisent les résultats selon les KPI.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -17,13 +17,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '48'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Analysez les performances de fidélité avec le tableau de bord des insights
+# Analysez les performances de fidélité avec le tableau de bord d’informations
 
-Explorez le tableau de bord des informations de fidélité, où les informations générées par l’IA font apparaître des modifications importantes et classent les résultats par ordre de priorité selon les KPI.
+Découvrez le tableau de bord des insights sur la fidélité, où les insights générés par l’IA mettent en évidence les changements significatifs et hiérarchisent les résultats selon les KPI.
 
->[!VIDEO](https://video.tv.adobe.com/v/3502424/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3502413/?learn=on&enablevpops)

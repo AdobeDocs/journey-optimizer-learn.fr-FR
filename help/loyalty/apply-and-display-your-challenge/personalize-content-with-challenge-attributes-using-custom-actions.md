@@ -1,6 +1,6 @@
 ---
-title: Personnaliser du contenu avec des attributs de défi à l’aide d’actions personnalisées
-description: Découvrez comment récupérer les données de défi avec une action personnalisée et les utiliser pour personnaliser de manière dynamique les cartes de contenu et les expériences basées sur du code en fonction de la progression du défi et des récompenses de chaque membre.
+title: Personnaliser le contenu avec des attributs de défi à l’aide d’actions personnalisées
+description: Découvrez comment récupérer les données des défis avec une action personnalisée et comment les utiliser pour personnaliser de manière dynamique les cartes de contenu et les expériences basées sur du code en fonction de la progression dans les défis et des récompenses de chaque membre.
 role: User
 level: Experienced
 doc-type: Feature Video
@@ -32,15 +32,13 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: b812dd2c5228314771c572a184ae396aa400d524
-workflow-type: tm+mt
-source-wordcount: 76
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '76'
+ht-degree: 100%
 ---
 
+# Personnaliser le contenu avec des attributs de défi à l’aide d’actions personnalisées
 
-# Personnaliser du contenu avec des attributs de défi à l’aide d’actions personnalisées
+Découvrez comment récupérer les données des défis avec une action personnalisée et comment les utiliser pour personnaliser de manière dynamique les cartes de contenu et les expériences basées sur du code en fonction de la progression dans les défis et des récompenses de chaque membre.
 
-Découvrez comment récupérer les données de défi avec une action personnalisée et les utiliser pour personnaliser de manière dynamique les cartes de contenu et les expériences basées sur du code en fonction de la progression du défi et des récompenses de chaque membre.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503386/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)

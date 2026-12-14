@@ -1,6 +1,6 @@
 ---
 title: Configurer un défi de fidélité
-description: Découvrez comment configurer un défi de fidélité en sélectionnant le type de défi approprié, en configurant des audiences et des plannings, en définissant des règles de participation et en contrôlant le suivi et la récompense de la progression.
+description: Découvrez comment configurer un défi de fidélité en sélectionnant le type de défi approprié, en configurant les audiences et les plannings, en définissant les règles de participation et en contrôlant la façon dont la progression est suivie et récompensée.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
-
 
 # Configurer un défi de fidélité
 
-Découvrez comment configurer un défi de fidélité en sélectionnant le type de défi approprié, en configurant des audiences et des plannings, en définissant des règles de participation et en contrôlant le suivi et la récompense de la progression.
+Découvrez comment configurer un défi de fidélité en sélectionnant le type de défi approprié, en configurant les audiences et les plannings, en définissant les règles de participation et en contrôlant la façon dont la progression est suivie et récompensée.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496473/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)

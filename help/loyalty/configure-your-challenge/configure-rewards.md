@@ -1,6 +1,6 @@
 ---
 title: Configurer les récompenses
-description: Découvrez comment configurer les récompenses du défi en sélectionnant les types de récompense, en définissant les méthodes de diffusion et en récompensant les participants aux jalons clés ou à l’issue du défi.
+description: Découvrez comment configurer les récompenses de défis en sélectionnant les types de récompense, en définissant les méthodes de remise et en récompensant les participants et participantes lorsqu’ils atteignent des paliers clés ou réussissent le défi.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 50
-ht-degree: 8%
-
+workflow-type: ht
+source-wordcount: '50'
+ht-degree: 100%
 ---
-
 
 # Configurer les récompenses
 
-Découvrez comment configurer les récompenses du défi en sélectionnant les types de récompense, en définissant les méthodes de diffusion et en récompensant les participants aux jalons clés ou à l’issue du défi.
+Découvrez comment configurer les récompenses de défis en sélectionnant les types de récompense, en définissant les méthodes de remise et en récompensant les participants et participantes lorsqu’ils atteignent des paliers clés ou réussissent le défi.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496483/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
 title: Connecter et mapper les données de fidélité
-description: Découvrez comment configurer une connexion source d’API HTTP et des flux de données dans Adobe Experience Platform, puis mapper les champs de profil de fidélité et d’événement à vos jeux de données.
+description: Découvrez comment configurer une connexion source d’API HTTP et des flux de données dans Adobe Experience Platform, puis mapper des champs de profil et d’événements de fidélité à vos jeux de données.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Connecter et mapper les données de fidélité
 
-Découvrez comment créer une connexion API HTTP et des flux de données, puis mapper les champs d’événement et de profil de fidélité entrants à vos jeux de données.
+Découvrez comment créer une connexion API HTTP et des flux de données, puis mapper les champs de profils de fidélité et d’événements entrants à vos jeux de données.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504131/?captions=fre_fr&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504118/?learn=on)

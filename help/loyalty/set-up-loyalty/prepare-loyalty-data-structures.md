@@ -1,6 +1,6 @@
 ---
-title: Préparation des structures de données de fidélité
-description: Découvrez comment créer des schémas XDM et des jeux de données compatibles avec les profils dans Adobe Experience Platform pour recevoir des données de profil des membres du programme de fidélité et des données d’événement de fidélité.
+title: Préparer les structures de données de fidélité
+description: Découvrez comment créer des schémas XDM et des jeux de données activés pour les profils dans Adobe Experience Platform afin de recevoir des données de profil des membres du programme de fidélité et des données d’évènements de fidélité.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Préparation des structures de données de fidélité
+# Préparer les structures de données de fidélité
 
-Découvrez comment configurer les schémas XDM et les jeux de données activés pour le profil nécessaires pour recevoir des données de membre et d’événement du programme de fidélité dans Adobe Experience Platform.
+Découvrez comment configurer les schémas XDM et les jeux de données activés pour les profils nécessaires pour recevoir les données des membres et les données des évènements de fidélité dans Adobe Experience Platform.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504140/?captions=fre_fr&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)

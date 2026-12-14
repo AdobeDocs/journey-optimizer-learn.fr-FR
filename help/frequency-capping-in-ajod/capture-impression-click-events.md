@@ -1,6 +1,6 @@
 ---
-title: Capturer des événements d’impressions et d’interactions
-description: Capturez les événements d’impression et d’interaction et préparez les données pour le compte rendu des performances dans Journey Optimizer.
+title: Capturer les événements d’impressions et d’interactions
+description: Capturez les événements d’impressions et d’interactions et préparez les données pour la création de rapports dans Journey Optimizer.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,47 +25,47 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '472'
-ht-degree: 12%
+ht-degree: 100%
 ---
-# Capturer des événements d’impressions et d’interactions
+# Capturer les événements d’impressions et d’interactions
 
-Pour activer le reporting sur les impressions d&#39;offre et les clics provenant d&#39;AJO Decisioning, les composants suivants doivent être configurés :
+Pour activer la création de rapports sur les impressions et les clics des offres provenant de la prise de décision d’AJO, les composants suivants doivent être configurés :
 >[!NOTE]
 >
-> Ces conditions préalables ont déjà été remplies dans la section Créer un schéma et un jeu de données du [tutoriel précédent](https://experienceleague.adobe.com/fr/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/create-schema-and-dataset)
+> Ces conditions préalables ont déjà été remplies dans la section Créer un schéma et un jeu de données du [tutoriel précédent](https://experienceleague.adobe.com/fr/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/create-schema-and-dataset).
 
 ## &#x200B;1. Jeu de données dans Adobe Experience Platform (AEP)
 
-- Jeu de données basé sur un schéma **XDM ExperienceEvent**.
+- Un jeu de données basé sur un schéma **XDM ExperienceEvent**.
 
-Le schéma doit inclure `Web Details` groupe de champs qui capture l’URL de la page, le référent, etc.
+Le schéma doit inclure le groupe de champs `Web Details` qui capture l’URL de la page, le référent, etc.
 
-## &#x200B;2. Configuration du flux de données
+## &#x200B;2. Configuration du train de données
 
-- Un **flux de données** doit être créé dans Adobe Experience Platform.
-- Ce flux de données doit être lié au jeu de données configuré ci-dessus pour s’assurer que tous les événements Web SDK sont correctement ingérés dans la bonne destination.
+- Un **train de données** doit être créé dans Adobe Experience Platform.
+- Ce train de données doit être lié au jeu de données configuré ci-dessus pour s’assurer que tous les événements du SDK web sont correctement ingérés vers la bonne destination.
 
-## &#x200B;3. Propriété Adobe Experience Platform Tags
+## &#x200B;3. Propriété des balises Adobe Experience Platform
 
-- Extension AEP Web SDK configurée pour utiliser le flux de données créé à l’étape précédente.
-- Service Experience Cloud ID configuré
-- Un élément de données appelé ECID est ajouté à la propriété
-- Implémenté sur le site où les offres sont rendues.
+- Extension SDK web AEP configurée pour utiliser le train de données créé à l’étape précédente.
+- Service d’identifiants Experience Cloud configuré.
+- Un élément de données nommé ECID est ajouté à la propriété.
+- Implémenté sur le site où le rendu des offres est généré.
 
 
-Pour activer le reporting sur les performances des offres, la première étape consiste à capturer le moment où les offres sont affichées (impressions) et celui où les visiteurs les cliquent (interactions). Ces événements fournissent la base nécessaire pour mesurer l’engagement, calculer les taux de clics publicitaires et analyser l’efficacité des offres dans Adobe Experience Platform.
+Pour activer la création de rapports sur les performances des offres, la première étape consiste à capturer le moment où les offres sont affichées (impressions) et celui où elles font l’objet d’un clic (interactions). Ces événements servent de base permettant de mesurer l’engagement, calculer les taux de clics et analyser l’efficacité des offres dans Adobe Experience Platform.
 
-La fonction alloy(« sendEvent ») est utilisée pour consigner les interactions utilisateur avec les offres renvoyées par Adobe Journey Optimizer (AJO).
+La fonction alloy(&quot;sendEvent&quot;) sert à créer des logs des interactions des utilisateurs et des utilisatrices pour les offres renvoyées par Adobe Journey Optimizer (AJO).
 
-La payload sendEvent capture les interactions d’offre en incluant le type d’événement (decisioning.propositionDisplay pour les impressions ou decisioning.propositionInteract pour les clics), un identifiant d’événement unique, l’horodatage et l’identité de l’utilisateur (identityMap). Elle inclut également la liste des offres (propositions) affichées ou sur lesquelles l’utilisateur ou l’utilisatrice a cliqué, ainsi que des jetons de suivi pour garantir une attribution précise. Cette structure permet le reporting et l’optimisation des performances des offres personnalisées dans Adobe Journey Optimizer.
+La payload sendEvent capture les interactions avec les offres en incluant le type d’événement (decisioning.propositionDisplay pour les impressions ou decisioning.propositionInteract pour les clics), un identifiant d’événement unique, la date et l’heure, ainsi que l’identité de l’utilisateur ou de l’utilisatrice (identityMap). Elle inclut également la liste des offres (propositions) affichées ou cliquées, ainsi que des jetons de suivi afin de garantir une attribution précise. Cette structure permet la création de rapports et l’optimisation des performances des offres personnalisées dans Adobe Journey Optimizer.
 
-Deux types d’événements d’interaction sont capturés :
+Deux types d’événements d’interactions sont capturés :
 
 ## Événement d’impression
 
-Une impression se produit lorsqu’une offre est rendue sur la page et devient visible par l’utilisateur. Le suivi de l&#39;événement s&#39;effectue à l&#39;aide du type d&#39;événement decisioning.propositionDisplay.
+Une impression se produit lorsque le rendu d’une offre est généré sur la page et qu’elle devient visible pour l’utilisateur ou l’utilisatrice. Le suivi de l’événement s’effectue à l’aide du type d’événement decisioning.propositionDisplay.
 
 
 ```javascript
@@ -100,9 +100,9 @@ Une impression se produit lorsqu’une offre est rendue sur la page et devient v
         }
 ```
 
-## Interaction d’offre
+## Interaction avec les offres
 
-Une interaction est enregistrée lorsqu’un utilisateur clique sur un call-to-action (CTA) dans l’offre rendue. Le suivi de l&#39;événement s&#39;effectue à l&#39;aide du type d&#39;événement decisioning.propositionInteract.
+Une interaction est enregistrée lorsqu’un utilisateur ou une utilisatrice clique sur un appel à l’action dans l’offre affichée. Le suivi de l’événement s’effectue à l’aide du type d’événement decisioning.propositionInteract.
 
 ```javascript
 alloy("sendEvent", {
@@ -133,6 +133,6 @@ alloy("sendEvent", {
               })
 ```
 
-L’inclusion de propositions dans les événements de clics et d’impressions est essentielle pour un reporting précis des offres dans Adobe Journey Optimizer. Ces propositions représentent les offres exactes qui ont été présentées à l’utilisateur ou l’utilisatrice, ce qui permet à Adobe d’attribuer les interactions utilisateur (par exemple, les impressions ou les clics) aux décisions spécifiques prises par le système.
+L’inclusion des propositions dans les événements de clic et d’impression est essentielle pour générer des rapports précis sur les offres dans Adobe Journey Optimizer. Ces propositions représentent les offres exactes qui ont été présentées à l’utilisateur ou à l’utilisatrice, ce qui permet à Adobe d’attribuer les interactions utilisateur (par exemple, les impressions ou les clics) aux décisions spécifiques prises par le système.
 
-Chaque offre dans une proposition comprend un jeton de suivi, qui est un identifiant unique généré par Adobe. Ce jeton doit être transmis exactement tel qu’il est reçu, sans modification, dans l’événement de clic ou d’impression correspondant. Les jetons de suivi correspondants permettent à Adobe d’associer précisément l’action de l’utilisateur ou utilisatrice à la décision d’offres correcte, ce qui active la création de rapports en aval et l’optimisation basée sur l’IA.
+Chaque offre dans une proposition comprend un jeton de suivi, qui est un identifiant unique généré par Adobe. Ce jeton doit être transmis exactement tel qu’il est reçu, sans modification, dans l’évènement de clic ou d’impression correspondant. Les jetons de suivi correspondants permettent à Adobe d’associer précisément l’action de l’utilisateur ou utilisatrice à la décision d’offres correcte, ce qui active la création de rapports en aval et l’optimisation basée sur l’IA.

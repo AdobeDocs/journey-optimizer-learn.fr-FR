@@ -13,7 +13,7 @@ role: User
 level: Beginner
 exl-id: dc510572-96c8-42bd-b213-e8738510bb0c
 source-git-commit: 14b446afd41cff9ab116c1d28ade02b520892852
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '54'
 ht-degree: 100%
 ---
@@ -21,4 +21,4 @@ ht-degree: 100%
 
 Découvrez les principes de base de création d’un parcours dans la zone de travail du parcours.
 
->[!VIDEO](https://video.tv.adobe.com/v/3430351?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3424996?quality=12&learn=on){transcript=true}
